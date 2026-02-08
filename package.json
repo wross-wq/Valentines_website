@@ -1,0 +1,9 @@
+{
+  "name": "local-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "serve": "npx serve ."
+  }
+}
